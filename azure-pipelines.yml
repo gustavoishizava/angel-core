@@ -12,7 +12,7 @@ pool:
   vmImage: 'ubuntu-24.04'
 
 variables:
-  solution: '**/*.sln'
+  solution: '**/*.slnx'
   buildPlatform: 'Any CPU'
   buildConfiguration: 'Release'
   dotnetSdkVersion: 10.0.x
