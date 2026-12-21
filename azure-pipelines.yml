@@ -69,6 +69,8 @@ stages:
         displayName: 'Pack and Push to NuGet'
         pool:
           vmImage: 'ubuntu-24.04'
+        variables:
+          - group: 'NuGet API'
         environment: 'NuGetPreview'
         strategy:
           runOnce:
@@ -102,6 +104,8 @@ stages:
         displayName: 'Pack and Push to NuGet'
         pool:
           vmImage: 'ubuntu-24.04'
+        variables:
+          - group: 'NuGet API'
         environment: 'NuGetPush'
         strategy:
           runOnce:
