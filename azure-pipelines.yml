@@ -16,7 +16,7 @@ variables:
   buildPlatform: 'Any CPU'
   buildConfiguration: 'Release'
   dotnetSdkVersion: 10.0.x
-  packageProject: '**/AngelCore.csproj'
+  packageProject: '**/Angel.Core.csproj'
   unitTestPathPattern: '**/*UnitTest/*.csproj'
   previewCounter: $[counter(variables['Build.SourceBranchName'], 1)]
   packagePreviewVersion: '$(Build.SourceBranchName)-preview$(previewCounter)'
