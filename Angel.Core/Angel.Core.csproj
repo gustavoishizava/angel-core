@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>AngelCore</PackageId>
+    <Authors>Gustavo C. Ishizava</Authors>
+    <PackageTags>AngelCore;Extensions</PackageTags>
+    <Description>
+      AngelCore is a lightweight .NET library that provides core extensions and utilities 
+      for your applications.
+    </Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/gustavoishizava/angel-core</RepositoryUrl>
+  </PropertyGroup>
+
+</Project>

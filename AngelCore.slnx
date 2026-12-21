@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Angel.Core.UnitTest/Angel.Core.UnitTest.csproj" />
+  <Project Path="Angel.Core/Angel.Core.csproj" />
+</Solution>
